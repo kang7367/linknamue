@@ -10,12 +10,16 @@ export default function LinkCard({ link }: Props) {
       href={link.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex w-full items-center gap-3 rounded-2xl border border-gray-200 bg-white px-5 py-4 font-medium shadow-sm transition hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] dark:border-gray-800 dark:bg-gray-900 dark:hover:border-gray-700"
+      className="group flex w-full items-center gap-3 rounded-[1.25rem] border border-white/60 bg-white/45 px-5 py-[1.125rem] text-[0.975rem] font-semibold text-stone-800 shadow-[0_4px_24px_-8px_rgba(120,70,40,0.18)] backdrop-blur-xl transition duration-300 ease-out hover:-translate-y-px hover:bg-white/65 hover:shadow-[0_8px_28px_-8px_rgba(120,70,40,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300/70 active:translate-y-0 dark:border-white/10 dark:bg-white/[0.06] dark:text-stone-100 dark:shadow-[0_4px_24px_-8px_rgba(0,0,0,0.5)] dark:hover:bg-white/[0.1]"
     >
-      {link.emoji && <span className="text-xl" aria-hidden>{link.emoji}</span>}
+      {link.emoji && (
+        <span className="w-6 text-center text-xl" aria-hidden>
+          {link.emoji}
+        </span>
+      )}
       <span className="flex-1 text-center">{link.title}</span>
       {/* 이모지 폭만큼 오른쪽 여백을 맞춰 제목을 가운데 정렬 */}
-      {link.emoji && <span className="w-5" aria-hidden />}
+      {link.emoji && <span className="w-6" aria-hidden />}
     </a>
   );
 }

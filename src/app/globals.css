@@ -1,3 +1,29 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* 따뜻한 톤의 부드러운 그라데이션 배경 (스크롤해도 고정) */
+  body {
+    background-color: #fbf3ea;
+    background-image:
+      radial-gradient(60rem 40rem at 10% -10%, #ffd9c2 0%, transparent 60%),
+      radial-gradient(50rem 40rem at 110% 20%, #f8d3dc 0%, transparent 55%),
+      radial-gradient(60rem 50rem at 50% 120%, #fde7c4 0%, transparent 60%);
+    background-attachment: fixed;
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+  }
+
+  .dark body {
+    background-color: #17120f;
+    background-image:
+      radial-gradient(60rem 40rem at 10% -10%, #3a2418 0%, transparent 60%),
+      radial-gradient(50rem 40rem at 110% 20%, #3a1f2a 0%, transparent 55%),
+      radial-gradient(60rem 50rem at 50% 120%, #2e2416 0%, transparent 60%);
+  }
+}

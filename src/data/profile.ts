@@ -13,14 +13,13 @@ export type Profile = {
   links: LinkItem[];
 };
 
-// TODO: 보여 주기용 더미 값입니다. 나중에 실제 내용으로 교체하세요.
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  avatar: "/avatar-placeholder.svg",
+  name: "박강인",
+  bio: "풀스택 개발자 | 무엇이든 뚝딱뚝딱 만듭니다",
+  avatar: "/profile.png",
   links: [
-    { id: "link-1", title: "링크 카드 1", url: "https://example.com" },
-    { id: "link-2", title: "링크 카드 2", url: "https://example.com" },
-    { id: "link-3", title: "링크 카드 3", url: "https://example.com" },
+    { id: "github", title: "깃허브", url: "https://github.com/kang7367/dtw", emoji: "🐙" },
+    { id: "blog", title: "블로그", url: "https://blog.naver.com/rkddls7367", emoji: "📝" },
+    { id: "email", title: "이메일", url: "mailto:rkddls7367@naver.com", emoji: "✉️" },
   ],
 };
